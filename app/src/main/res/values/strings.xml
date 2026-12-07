@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AssignmentOne</string>
+    <string name="campus_title">CampusLife</string>
+    <string name="topic_clicked">%1$s clicked</string>
+    <string name="detail_placeholder">Topic details</string>
+    <string name="facilities">Facilities</string>
+    <string name="events">Events</string>
+    <string name="clubs">Clubs</string>
+    <string name="support">Support</string>
+</resources>
