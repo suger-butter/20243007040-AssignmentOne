@@ -1,0 +1,8 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:contentDescription="@null" android:scaleType="centerCrop"
+        android:src="@drawable/img_main_banner" />
+    <TextView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="#46000000" android:gravity="center" android:text="@string/campus_title"
+        android:textColor="@android:color/white" android:textSize="40sp" android:textStyle="bold" />
+</FrameLayout>
