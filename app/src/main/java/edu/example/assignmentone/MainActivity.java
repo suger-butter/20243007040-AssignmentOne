@@ -1,6 +1,7 @@
 package edu.example.assignmentone;
 
 import android.app.Activity;
+import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Toast;
 
@@ -17,6 +18,9 @@ public final class MainActivity extends Activity {
 
     private void openTopic(Topic topic) {
         Toast.makeText(this, getString(R.string.topic_clicked, getString(topic.label)), Toast.LENGTH_SHORT).show();
+        Intent intent = new Intent(this, DetailActivity.class);
+        intent.putExtra(DetailActivity.EXTRA_TOPIC, topic.ordinal());
+        startActivity(intent);
     }
 
     // The order mirrors the image, title and content arrays supplied for the assignment.
