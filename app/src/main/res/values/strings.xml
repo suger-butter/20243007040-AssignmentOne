@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">AssignmentOne</string>
+    <string name="app_name">CampusLife</string>
     <string name="campus_title">CampusLife</string>
     <string name="topic_clicked">%1$s clicked</string>
     <string name="detail_placeholder">Topic details</string>
